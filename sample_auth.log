@@ -1,0 +1,10 @@
+2026-12-10 09:12:01 INFO Failed login for user admin from 192.168.1.50
+2026-12-10 09:12:05 INFO Failed login for user root from 192.168.1.50
+2026-12-10 09:12:09 INFO Failed login for user admin from 192.168.1.50
+2026-12-10 09:12:14 INFO Failed login for user guest from 192.168.1.50
+2026-12-10 09:15:30 INFO Successful login for user hajera from 10.0.0.12
+2026-12-10 09:18:44 INFO Failed login for user user1 from 203.0.113.45
+2026-12-10 09:20:10 INFO Successful login for user admin from 10.0.0.15
+2026-12-10 09:22:01 INFO Failed login for user oracle from 192.168.1.50
+2026-12-10 09:25:19 INFO Failed login for user test from 198.51.100.23
+2026-12-10 09:25:22 INFO Failed login for user test from 198.51.100.23

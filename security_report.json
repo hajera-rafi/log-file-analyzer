@@ -1,0 +1,22 @@
+{
+    "summary": {
+        "total_logs_processed": 10,
+        "malformed_logs": 0,
+        "successful_logins": 2,
+        "total_failed_logins": 8,
+        "suspicious_ip_count": 1
+    },
+    "alerts": [
+        {
+            "ip_address": "192.168.1.50",
+            "failed_attempts": 5,
+            "targeted_users": [
+                "admin",
+                "guest",
+                "oracle",
+                "root"
+            ],
+            "severity": "MEDIUM"
+        }
+    ]
+}
